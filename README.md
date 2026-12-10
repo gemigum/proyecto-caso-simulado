@@ -61,7 +61,7 @@ python src/generar_caso_simulado.py --duckdb                            # carga 
 Con la misma semilla se obtienen exactamente los mismos datos. La ejecución simple tarda unos
 segundos; con 200 réplicas, cerca de un minuto.
 
-## Resultados (Tabla 17 de la memoria)
+## Resultados
 
 Media de 200 réplicas e intervalo entre los percentiles 2,5 y 97,5:
 
