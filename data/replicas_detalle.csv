@@ -1,0 +1,1401 @@
+﻿indicador,linea_base,con_N1,diferencia,replica,afectados
+"Latencia mediana, todos los eventos (h)",108.4,17.2,-91.2,1,18
+"Latencia P90, todos los eventos (h)",183.2,29.3,-153.9,1,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,1,18
+Detección a tiempo (%),77.8,100.0,22.2,1,18
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,1,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,1,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,1,18
+"Latencia mediana, todos los eventos (h)",110.3,17.2,-93.1,2,8
+"Latencia P90, todos los eventos (h)",184.7,30.1,-154.5,2,8
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,2,8
+Detección a tiempo (%),62.5,100.0,37.5,2,8
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,2,8
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,2,8
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,2,8
+"Latencia mediana, todos los eventos (h)",110.8,16.9,-93.9,3,13
+"Latencia P90, todos los eventos (h)",183.7,31.5,-152.2,3,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,3,13
+Detección a tiempo (%),69.2,100.0,30.8,3,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,3,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,3,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,3,13
+"Latencia mediana, todos los eventos (h)",106.7,16.6,-90.1,4,6
+"Latencia P90, todos los eventos (h)",182.8,32.6,-150.2,4,6
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,4,6
+Detección a tiempo (%),50.0,100.0,50.0,4,6
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,4,6
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,4,6
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,4,6
+"Latencia mediana, todos los eventos (h)",110.3,17.3,-93.0,5,14
+"Latencia P90, todos los eventos (h)",180.5,30.4,-150.1,5,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,5,14
+Detección a tiempo (%),57.1,100.0,42.9,5,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,5,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,5,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,5,14
+"Latencia mediana, todos los eventos (h)",106.8,17.5,-89.4,6,11
+"Latencia P90, todos los eventos (h)",182.7,31.5,-151.2,6,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,6,11
+Detección a tiempo (%),45.5,100.0,54.5,6,11
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,6,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,6,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,6,11
+"Latencia mediana, todos los eventos (h)",108.1,17.2,-90.9,7,10
+"Latencia P90, todos los eventos (h)",183.9,30.5,-153.4,7,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,7,10
+Detección a tiempo (%),50.0,100.0,50.0,7,10
+"Margen de reacción mediano (h), todos los afectados",69.0,143.0,74.0,7,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,7,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,7,10
+"Latencia mediana, todos los eventos (h)",106.4,17.3,-89.2,8,26
+"Latencia P90, todos los eventos (h)",185.0,29.9,-155.1,8,26
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,8,26
+Detección a tiempo (%),84.6,100.0,15.4,8,26
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,8,26
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,8,26
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,8,26
+"Latencia mediana, todos los eventos (h)",110.5,17.5,-93.1,9,20
+"Latencia P90, todos los eventos (h)",183.4,32.1,-151.2,9,20
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,9,20
+Detección a tiempo (%),75.0,100.0,25.0,9,20
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,9,20
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,9,20
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,9,20
+"Latencia mediana, todos los eventos (h)",112.1,16.9,-95.2,10,11
+"Latencia P90, todos los eventos (h)",185.7,30.0,-155.6,10,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,10,11
+Detección a tiempo (%),72.7,100.0,27.3,10,11
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,10,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,10,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,10,11
+"Latencia mediana, todos los eventos (h)",110.7,17.5,-93.3,11,12
+"Latencia P90, todos los eventos (h)",184.2,32.7,-151.5,11,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,11,12
+Detección a tiempo (%),91.7,100.0,8.3,11,12
+"Margen de reacción mediano (h), todos los afectados",237.0,311.0,74.0,11,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,11,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,11,12
+"Latencia mediana, todos los eventos (h)",109.3,17.4,-91.9,12,11
+"Latencia P90, todos los eventos (h)",183.6,32.6,-151.0,12,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,12,11
+Detección a tiempo (%),81.8,100.0,18.2,12,11
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,12,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,12,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,12,11
+"Latencia mediana, todos los eventos (h)",109.1,17.4,-91.7,13,15
+"Latencia P90, todos los eventos (h)",186.9,31.8,-155.1,13,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,13,15
+Detección a tiempo (%),80.0,100.0,20.0,13,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,13,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,13,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,13,15
+"Latencia mediana, todos los eventos (h)",114.0,17.1,-96.9,14,22
+"Latencia P90, todos los eventos (h)",186.0,29.8,-156.1,14,22
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,14,22
+Detección a tiempo (%),68.2,100.0,31.8,14,22
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,14,22
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,14,22
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,14,22
+"Latencia mediana, todos los eventos (h)",112.6,16.8,-95.9,15,15
+"Latencia P90, todos los eventos (h)",183.8,29.9,-153.9,15,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,15,15
+Detección a tiempo (%),66.7,100.0,33.3,15,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,15,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,15,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,15,15
+"Latencia mediana, todos los eventos (h)",110.1,17.3,-92.7,16,13
+"Latencia P90, todos los eventos (h)",185.5,32.1,-153.4,16,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,16,13
+Detección a tiempo (%),38.5,100.0,61.5,16,13
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,16,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,16,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,16,13
+"Latencia mediana, todos los eventos (h)",112.3,16.9,-95.4,17,10
+"Latencia P90, todos los eventos (h)",184.9,32.0,-152.9,17,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,17,10
+Detección a tiempo (%),80.0,100.0,20.0,17,10
+"Margen de reacción mediano (h), todos los afectados",321.0,383.0,62.0,17,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,17,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,17,10
+"Latencia mediana, todos los eventos (h)",109.6,17.0,-92.6,18,10
+"Latencia P90, todos los eventos (h)",184.6,30.1,-154.5,18,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,18,10
+Detección a tiempo (%),90.0,100.0,10.0,18,10
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,18,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,18,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,18,10
+"Latencia mediana, todos los eventos (h)",110.3,16.9,-93.3,19,14
+"Latencia P90, todos los eventos (h)",184.7,30.7,-154.0,19,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,19,14
+Detección a tiempo (%),57.1,100.0,42.9,19,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,19,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,19,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,19,14
+"Latencia mediana, todos los eventos (h)",109.6,16.9,-92.7,20,12
+"Latencia P90, todos los eventos (h)",185.2,29.8,-155.4,20,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,20,12
+Detección a tiempo (%),75.0,100.0,25.0,20,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,20,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,20,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,20,12
+"Latencia mediana, todos los eventos (h)",109.8,16.9,-92.8,21,11
+"Latencia P90, todos los eventos (h)",183.7,30.1,-153.6,21,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,21,11
+Detección a tiempo (%),63.6,100.0,36.4,21,11
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,21,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,21,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,21,11
+"Latencia mediana, todos los eventos (h)",107.2,17.0,-90.3,22,16
+"Latencia P90, todos los eventos (h)",183.8,30.5,-153.2,22,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,22,16
+Detección a tiempo (%),75.0,100.0,25.0,22,16
+"Margen de reacción mediano (h), todos los afectados",237.0,323.0,86.0,22,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,22,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,22,16
+"Latencia mediana, todos los eventos (h)",107.3,17.1,-90.2,23,18
+"Latencia P90, todos los eventos (h)",183.1,32.5,-150.7,23,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,23,18
+Detección a tiempo (%),83.3,100.0,16.7,23,18
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,23,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,23,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,23,18
+"Latencia mediana, todos los eventos (h)",112.3,16.9,-95.4,24,12
+"Latencia P90, todos los eventos (h)",182.1,30.1,-152.0,24,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,24,12
+Detección a tiempo (%),83.3,100.0,16.7,24,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,24,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,24,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,24,12
+"Latencia mediana, todos los eventos (h)",113.9,17.3,-96.5,25,13
+"Latencia P90, todos los eventos (h)",187.2,30.8,-156.3,25,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,25,13
+Detección a tiempo (%),61.5,100.0,38.5,25,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,25,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,25,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,25,13
+"Latencia mediana, todos los eventos (h)",109.2,17.1,-92.0,26,11
+"Latencia P90, todos los eventos (h)",184.8,30.6,-154.2,26,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,26,11
+Detección a tiempo (%),72.7,100.0,27.3,26,11
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,26,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,26,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,26,11
+"Latencia mediana, todos los eventos (h)",113.1,17.2,-95.9,27,18
+"Latencia P90, todos los eventos (h)",183.9,30.6,-153.2,27,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,27,18
+Detección a tiempo (%),61.1,100.0,38.9,27,18
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,27,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,27,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,27,18
+"Latencia mediana, todos los eventos (h)",111.3,17.1,-94.2,28,14
+"Latencia P90, todos los eventos (h)",186.4,32.1,-154.3,28,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,28,14
+Detección a tiempo (%),50.0,100.0,50.0,28,14
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,28,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,28,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,28,14
+"Latencia mediana, todos los eventos (h)",110.0,17.1,-92.9,29,17
+"Latencia P90, todos los eventos (h)",186.4,31.9,-154.5,29,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,29,17
+Detección a tiempo (%),70.6,100.0,29.4,29,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,29,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,29,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,29,17
+"Latencia mediana, todos los eventos (h)",112.1,16.9,-95.3,30,11
+"Latencia P90, todos los eventos (h)",184.9,29.4,-155.5,30,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,30,11
+Detección a tiempo (%),54.5,100.0,45.5,30,11
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,30,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,30,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,30,11
+"Latencia mediana, todos los eventos (h)",110.0,17.7,-92.4,31,20
+"Latencia P90, todos los eventos (h)",185.0,31.8,-153.1,31,20
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,31,20
+Detección a tiempo (%),65.0,100.0,35.0,31,20
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,31,20
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,31,20
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,31,20
+"Latencia mediana, todos los eventos (h)",114.6,17.2,-97.4,32,7
+"Latencia P90, todos los eventos (h)",187.7,31.8,-155.9,32,7
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,32,7
+Detección a tiempo (%),57.1,100.0,42.9,32,7
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,32,7
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,32,7
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,32,7
+"Latencia mediana, todos los eventos (h)",110.9,17.0,-93.9,33,14
+"Latencia P90, todos los eventos (h)",182.2,30.3,-151.9,33,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,33,14
+Detección a tiempo (%),64.3,100.0,35.7,33,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,33,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,33,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,33,14
+"Latencia mediana, todos los eventos (h)",110.8,17.2,-93.6,34,11
+"Latencia P90, todos los eventos (h)",188.0,32.5,-155.5,34,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,34,11
+Detección a tiempo (%),72.7,100.0,27.3,34,11
+"Margen de reacción mediano (h), todos los afectados",321.0,395.0,74.0,34,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,34,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,34,11
+"Latencia mediana, todos los eventos (h)",112.7,16.5,-96.2,35,12
+"Latencia P90, todos los eventos (h)",184.9,29.8,-155.1,35,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,35,12
+Detección a tiempo (%),75.0,100.0,25.0,35,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,35,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,35,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,35,12
+"Latencia mediana, todos los eventos (h)",108.3,16.9,-91.4,36,16
+"Latencia P90, todos los eventos (h)",181.4,30.1,-151.3,36,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,36,16
+Detección a tiempo (%),56.2,100.0,43.8,36,16
+"Margen de reacción mediano (h), todos los afectados",153.0,239.0,86.0,36,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,36,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,36,16
+"Latencia mediana, todos los eventos (h)",107.9,17.4,-90.5,37,11
+"Latencia P90, todos los eventos (h)",185.3,30.2,-155.1,37,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,37,11
+Detección a tiempo (%),45.5,100.0,54.5,37,11
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,37,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,37,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,37,11
+"Latencia mediana, todos los eventos (h)",110.2,17.2,-93.0,38,14
+"Latencia P90, todos los eventos (h)",182.8,32.8,-150.0,38,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,38,14
+Detección a tiempo (%),42.9,100.0,57.1,38,14
+"Margen de reacción mediano (h), todos los afectados",-15.0,155.0,170.0,38,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,38,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,38,14
+"Latencia mediana, todos los eventos (h)",110.0,17.3,-92.7,39,12
+"Latencia P90, todos los eventos (h)",185.3,30.9,-154.4,39,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,39,12
+Detección a tiempo (%),75.0,100.0,25.0,39,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,39,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,39,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,39,12
+"Latencia mediana, todos los eventos (h)",106.4,17.2,-89.2,40,14
+"Latencia P90, todos los eventos (h)",183.8,30.0,-153.8,40,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,40,14
+Detección a tiempo (%),92.9,100.0,7.1,40,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,40,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,40,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,40,14
+"Latencia mediana, todos los eventos (h)",112.2,17.3,-94.9,41,10
+"Latencia P90, todos los eventos (h)",185.3,29.9,-155.4,41,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,41,10
+Detección a tiempo (%),70.0,100.0,30.0,41,10
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,41,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,41,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,41,10
+"Latencia mediana, todos los eventos (h)",106.2,17.5,-88.7,42,17
+"Latencia P90, todos los eventos (h)",186.3,30.9,-155.4,42,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,42,17
+Detección a tiempo (%),64.7,100.0,35.3,42,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,42,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,42,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,42,17
+"Latencia mediana, todos los eventos (h)",112.6,17.3,-95.3,43,18
+"Latencia P90, todos los eventos (h)",184.9,31.5,-153.4,43,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,43,18
+Detección a tiempo (%),61.1,100.0,38.9,43,18
+"Margen de reacción mediano (h), todos los afectados",153.0,239.0,86.0,43,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,43,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,43,18
+"Latencia mediana, todos los eventos (h)",107.9,17.1,-90.9,44,7
+"Latencia P90, todos los eventos (h)",186.5,29.7,-156.7,44,7
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,44,7
+Detección a tiempo (%),57.1,100.0,42.9,44,7
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,44,7
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,44,7
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,44,7
+"Latencia mediana, todos los eventos (h)",108.4,17.8,-90.6,45,12
+"Latencia P90, todos los eventos (h)",188.3,35.1,-153.2,45,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,45,12
+Detección a tiempo (%),75.0,100.0,25.0,45,12
+"Margen de reacción mediano (h), todos los afectados",321.0,395.0,74.0,45,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,45,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,45,12
+"Latencia mediana, todos los eventos (h)",110.8,17.6,-93.2,46,13
+"Latencia P90, todos los eventos (h)",184.9,32.2,-152.8,46,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,46,13
+Detección a tiempo (%),53.8,100.0,46.2,46,13
+"Margen de reacción mediano (h), todos los afectados",153.0,203.0,50.0,46,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,46,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,46,13
+"Latencia mediana, todos los eventos (h)",106.0,17.2,-88.8,47,10
+"Latencia P90, todos los eventos (h)",181.9,30.0,-151.9,47,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,47,10
+Detección a tiempo (%),80.0,100.0,20.0,47,10
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,47,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,47,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,47,10
+"Latencia mediana, todos los eventos (h)",110.6,17.7,-92.9,48,10
+"Latencia P90, todos los eventos (h)",188.0,32.3,-155.7,48,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,48,10
+Detección a tiempo (%),50.0,100.0,50.0,48,10
+"Margen de reacción mediano (h), todos los afectados",69.0,251.0,182.0,48,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,48,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,48,10
+"Latencia mediana, todos los eventos (h)",108.2,17.4,-90.8,49,14
+"Latencia P90, todos los eventos (h)",185.7,33.0,-152.7,49,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,49,14
+Detección a tiempo (%),57.1,100.0,42.9,49,14
+"Margen de reacción mediano (h), todos los afectados",153.0,203.0,50.0,49,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,49,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,49,14
+"Latencia mediana, todos los eventos (h)",110.0,16.9,-93.1,50,12
+"Latencia P90, todos los eventos (h)",182.2,30.5,-151.7,50,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,50,12
+Detección a tiempo (%),66.7,100.0,33.3,50,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,50,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,50,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,50,12
+"Latencia mediana, todos los eventos (h)",109.3,16.9,-92.4,51,17
+"Latencia P90, todos los eventos (h)",186.2,30.8,-155.4,51,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,51,17
+Detección a tiempo (%),52.9,100.0,47.1,51,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,51,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,51,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,51,17
+"Latencia mediana, todos los eventos (h)",109.9,17.5,-92.4,52,13
+"Latencia P90, todos los eventos (h)",185.8,33.9,-151.9,52,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,52,13
+Detección a tiempo (%),69.2,100.0,30.8,52,13
+"Margen de reacción mediano (h), todos los afectados",153.0,227.0,74.0,52,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,52,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,52,13
+"Latencia mediana, todos los eventos (h)",106.7,17.2,-89.5,53,19
+"Latencia P90, todos los eventos (h)",183.5,30.8,-152.7,53,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,53,19
+Detección a tiempo (%),78.9,100.0,21.1,53,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,53,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,53,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,53,19
+"Latencia mediana, todos los eventos (h)",108.1,17.4,-90.7,54,13
+"Latencia P90, todos los eventos (h)",185.0,31.4,-153.6,54,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,54,13
+Detección a tiempo (%),76.9,100.0,23.1,54,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,54,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,54,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,54,13
+"Latencia mediana, todos los eventos (h)",114.2,17.1,-97.1,55,10
+"Latencia P90, todos los eventos (h)",187.4,30.5,-156.9,55,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,55,10
+Detección a tiempo (%),80.0,100.0,20.0,55,10
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,55,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,55,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,55,10
+"Latencia mediana, todos los eventos (h)",110.7,16.8,-93.9,56,12
+"Latencia P90, todos los eventos (h)",186.0,31.1,-154.9,56,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,56,12
+Detección a tiempo (%),75.0,100.0,25.0,56,12
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,56,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,56,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,56,12
+"Latencia mediana, todos los eventos (h)",110.7,17.1,-93.6,57,20
+"Latencia P90, todos los eventos (h)",184.7,30.4,-154.3,57,20
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,57,20
+Detección a tiempo (%),65.0,100.0,35.0,57,20
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,57,20
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,57,20
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,57,20
+"Latencia mediana, todos los eventos (h)",109.6,17.5,-92.0,58,16
+"Latencia P90, todos los eventos (h)",183.0,31.8,-151.1,58,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,58,16
+Detección a tiempo (%),68.8,100.0,31.2,58,16
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,58,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,58,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,58,16
+"Latencia mediana, todos los eventos (h)",108.7,17.4,-91.3,59,14
+"Latencia P90, todos los eventos (h)",186.1,30.7,-155.4,59,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,59,14
+Detección a tiempo (%),71.4,100.0,28.6,59,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,59,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,59,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,59,14
+"Latencia mediana, todos los eventos (h)",109.4,16.9,-92.5,60,11
+"Latencia P90, todos los eventos (h)",184.4,30.0,-154.3,60,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,60,11
+Detección a tiempo (%),100.0,100.0,0.0,60,11
+"Margen de reacción mediano (h), todos los afectados",153.0,419.0,266.0,60,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,60,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,60,11
+"Latencia mediana, todos los eventos (h)",109.9,16.9,-93.0,61,10
+"Latencia P90, todos los eventos (h)",183.6,30.4,-153.2,61,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,61,10
+Detección a tiempo (%),50.0,100.0,50.0,61,10
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,61,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,61,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,61,10
+"Latencia mediana, todos los eventos (h)",108.3,17.3,-90.9,62,15
+"Latencia P90, todos los eventos (h)",183.4,30.6,-152.8,62,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,62,15
+Detección a tiempo (%),53.3,100.0,46.7,62,15
+"Margen de reacción mediano (h), todos los afectados",153.0,227.0,74.0,62,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,62,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,62,15
+"Latencia mediana, todos los eventos (h)",113.3,17.2,-96.1,63,17
+"Latencia P90, todos los eventos (h)",185.1,31.3,-153.8,63,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,63,17
+Detección a tiempo (%),82.4,100.0,17.6,63,17
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,63,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,63,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,63,17
+"Latencia mediana, todos los eventos (h)",109.7,16.8,-92.9,64,18
+"Latencia P90, todos los eventos (h)",184.9,30.7,-154.2,64,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,64,18
+Detección a tiempo (%),50.0,100.0,50.0,64,18
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,64,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,64,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,64,18
+"Latencia mediana, todos los eventos (h)",111.7,17.2,-94.5,65,15
+"Latencia P90, todos los eventos (h)",184.3,28.9,-155.4,65,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,65,15
+Detección a tiempo (%),73.3,100.0,26.7,65,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,65,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,65,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,65,15
+"Latencia mediana, todos los eventos (h)",110.9,17.3,-93.6,66,23
+"Latencia P90, todos los eventos (h)",184.4,31.6,-152.7,66,23
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,66,23
+Detección a tiempo (%),52.2,100.0,47.8,66,23
+"Margen de reacción mediano (h), todos los afectados",153.0,227.0,74.0,66,23
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,66,23
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,66,23
+"Latencia mediana, todos los eventos (h)",108.0,17.7,-90.3,67,13
+"Latencia P90, todos los eventos (h)",183.7,31.9,-151.7,67,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,67,13
+Detección a tiempo (%),46.2,100.0,53.8,67,13
+"Margen de reacción mediano (h), todos los afectados",-15.0,251.0,266.0,67,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,67,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,67,13
+"Latencia mediana, todos los eventos (h)",108.4,17.6,-90.9,68,12
+"Latencia P90, todos los eventos (h)",186.9,31.6,-155.2,68,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,68,12
+Detección a tiempo (%),50.0,100.0,50.0,68,12
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,68,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,68,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,68,12
+"Latencia mediana, todos los eventos (h)",110.0,17.1,-92.9,69,24
+"Latencia P90, todos los eventos (h)",181.2,31.4,-149.8,69,24
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,69,24
+Detección a tiempo (%),75.0,100.0,25.0,69,24
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,69,24
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,69,24
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,69,24
+"Latencia mediana, todos los eventos (h)",111.9,17.0,-94.9,70,12
+"Latencia P90, todos los eventos (h)",185.1,31.6,-153.5,70,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,70,12
+Detección a tiempo (%),75.0,100.0,25.0,70,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,70,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,70,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,70,12
+"Latencia mediana, todos los eventos (h)",109.2,17.0,-92.2,71,16
+"Latencia P90, todos los eventos (h)",180.6,30.0,-150.6,71,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,71,16
+Detección a tiempo (%),75.0,100.0,25.0,71,16
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,71,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,71,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,71,16
+"Latencia mediana, todos los eventos (h)",107.5,16.8,-90.7,72,13
+"Latencia P90, todos los eventos (h)",185.1,29.9,-155.2,72,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,72,13
+Detección a tiempo (%),53.8,100.0,46.2,72,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,72,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,72,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,72,13
+"Latencia mediana, todos los eventos (h)",107.9,17.4,-90.4,73,13
+"Latencia P90, todos los eventos (h)",185.4,32.7,-152.7,73,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,73,13
+Detección a tiempo (%),61.5,100.0,38.5,73,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,73,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,73,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,73,13
+"Latencia mediana, todos los eventos (h)",110.1,17.4,-92.7,74,13
+"Latencia P90, todos los eventos (h)",181.6,30.7,-150.8,74,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,74,13
+Detección a tiempo (%),46.2,100.0,53.8,74,13
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,74,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,74,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,74,13
+"Latencia mediana, todos los eventos (h)",107.8,17.2,-90.6,75,5
+"Latencia P90, todos los eventos (h)",182.6,30.4,-152.2,75,5
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,75,5
+Detección a tiempo (%),60.0,100.0,40.0,75,5
+"Margen de reacción mediano (h), todos los afectados",153.0,203.0,50.0,75,5
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,75,5
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,75,5
+"Latencia mediana, todos los eventos (h)",109.2,16.9,-92.3,76,12
+"Latencia P90, todos los eventos (h)",183.5,31.0,-152.5,76,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,76,12
+Detección a tiempo (%),66.7,100.0,33.3,76,12
+"Margen de reacción mediano (h), todos los afectados",321.0,395.0,74.0,76,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,76,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,76,12
+"Latencia mediana, todos los eventos (h)",109.1,17.0,-92.0,77,15
+"Latencia P90, todos los eventos (h)",183.6,29.4,-154.1,77,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,77,15
+Detección a tiempo (%),46.7,100.0,53.3,77,15
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,77,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,77,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,77,15
+"Latencia mediana, todos los eventos (h)",113.3,17.1,-96.1,78,16
+"Latencia P90, todos los eventos (h)",187.1,31.3,-155.8,78,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,78,16
+Detección a tiempo (%),56.2,100.0,43.8,78,16
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,78,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,78,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,78,16
+"Latencia mediana, todos los eventos (h)",107.5,17.4,-90.0,79,11
+"Latencia P90, todos los eventos (h)",182.4,31.3,-151.0,79,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,79,11
+Detección a tiempo (%),81.8,100.0,18.2,79,11
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,79,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,79,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,79,11
+"Latencia mediana, todos los eventos (h)",108.2,17.2,-91.1,80,8
+"Latencia P90, todos los eventos (h)",185.9,31.7,-154.1,80,8
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,80,8
+Detección a tiempo (%),75.0,100.0,25.0,80,8
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,80,8
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,80,8
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,80,8
+"Latencia mediana, todos los eventos (h)",114.7,16.9,-97.8,81,10
+"Latencia P90, todos los eventos (h)",186.9,29.8,-157.2,81,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,81,10
+Detección a tiempo (%),60.0,100.0,40.0,81,10
+"Margen de reacción mediano (h), todos los afectados",153.0,215.0,62.0,81,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,81,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,81,10
+"Latencia mediana, todos los eventos (h)",111.3,17.0,-94.3,82,14
+"Latencia P90, todos los eventos (h)",184.1,30.5,-153.6,82,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,82,14
+Detección a tiempo (%),57.1,100.0,42.9,82,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,82,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,82,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,82,14
+"Latencia mediana, todos los eventos (h)",108.6,17.3,-91.3,83,14
+"Latencia P90, todos los eventos (h)",183.6,30.4,-153.1,83,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,83,14
+Detección a tiempo (%),50.0,100.0,50.0,83,14
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,83,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,83,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,83,14
+"Latencia mediana, todos los eventos (h)",108.8,17.2,-91.6,84,16
+"Latencia P90, todos los eventos (h)",184.1,31.1,-152.9,84,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,84,16
+Detección a tiempo (%),62.5,100.0,37.5,84,16
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,84,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,84,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,84,16
+"Latencia mediana, todos los eventos (h)",113.0,17.7,-95.4,85,15
+"Latencia P90, todos los eventos (h)",186.0,30.9,-155.1,85,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,85,15
+Detección a tiempo (%),73.3,100.0,26.7,85,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,85,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,85,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,85,15
+"Latencia mediana, todos los eventos (h)",110.9,16.7,-94.2,86,12
+"Latencia P90, todos los eventos (h)",184.3,31.2,-153.1,86,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,86,12
+Detección a tiempo (%),66.7,100.0,33.3,86,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,86,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,86,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,86,12
+"Latencia mediana, todos los eventos (h)",108.0,17.0,-91.0,87,24
+"Latencia P90, todos los eventos (h)",186.3,30.7,-155.7,87,24
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,87,24
+Detección a tiempo (%),50.0,100.0,50.0,87,24
+"Margen de reacción mediano (h), todos los afectados",69.0,239.0,170.0,87,24
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,87,24
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,87,24
+"Latencia mediana, todos los eventos (h)",107.1,17.0,-90.1,88,17
+"Latencia P90, todos los eventos (h)",182.3,31.4,-150.9,88,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,88,17
+Detección a tiempo (%),70.6,100.0,29.4,88,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,88,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,88,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,88,17
+"Latencia mediana, todos los eventos (h)",109.8,16.7,-93.1,89,11
+"Latencia P90, todos los eventos (h)",184.7,29.9,-154.7,89,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,89,11
+Detección a tiempo (%),54.5,100.0,45.5,89,11
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,89,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,89,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,89,11
+"Latencia mediana, todos los eventos (h)",111.2,17.4,-93.8,90,18
+"Latencia P90, todos los eventos (h)",185.2,30.2,-155.0,90,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,90,18
+Detección a tiempo (%),66.7,100.0,33.3,90,18
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,90,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,90,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,90,18
+"Latencia mediana, todos los eventos (h)",112.5,17.6,-94.9,91,21
+"Latencia P90, todos los eventos (h)",186.3,32.1,-154.2,91,21
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,91,21
+Detección a tiempo (%),57.1,100.0,42.9,91,21
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,91,21
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,91,21
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,91,21
+"Latencia mediana, todos los eventos (h)",108.6,17.7,-91.0,92,6
+"Latencia P90, todos los eventos (h)",184.3,31.4,-152.9,92,6
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,92,6
+Detección a tiempo (%),83.3,100.0,16.7,92,6
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,92,6
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,92,6
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,92,6
+"Latencia mediana, todos los eventos (h)",111.6,17.1,-94.5,93,18
+"Latencia P90, todos los eventos (h)",186.7,33.0,-153.7,93,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,93,18
+Detección a tiempo (%),77.8,100.0,22.2,93,18
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,93,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,93,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,93,18
+"Latencia mediana, todos los eventos (h)",109.6,17.0,-92.6,94,17
+"Latencia P90, todos los eventos (h)",184.6,30.5,-154.1,94,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,94,17
+Detección a tiempo (%),52.9,100.0,47.1,94,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,94,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,94,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,94,17
+"Latencia mediana, todos los eventos (h)",110.8,17.0,-93.7,95,23
+"Latencia P90, todos los eventos (h)",182.6,30.2,-152.4,95,23
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,95,23
+Detección a tiempo (%),60.9,100.0,39.1,95,23
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,95,23
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,95,23
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,95,23
+"Latencia mediana, todos los eventos (h)",107.7,16.9,-90.8,96,9
+"Latencia P90, todos los eventos (h)",181.0,31.4,-149.6,96,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,96,9
+Detección a tiempo (%),44.4,100.0,55.6,96,9
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,96,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,96,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,96,9
+"Latencia mediana, todos los eventos (h)",108.4,16.9,-91.5,97,17
+"Latencia P90, todos los eventos (h)",183.8,30.1,-153.6,97,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,97,17
+Detección a tiempo (%),64.7,100.0,35.3,97,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,97,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,97,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,97,17
+"Latencia mediana, todos los eventos (h)",108.5,17.7,-90.8,98,8
+"Latencia P90, todos los eventos (h)",186.7,32.4,-154.3,98,8
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,98,8
+Detección a tiempo (%),62.5,100.0,37.5,98,8
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,98,8
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,98,8
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,98,8
+"Latencia mediana, todos los eventos (h)",107.5,16.9,-90.7,99,11
+"Latencia P90, todos los eventos (h)",185.9,29.8,-156.1,99,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,99,11
+Detección a tiempo (%),45.5,100.0,54.5,99,11
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,99,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,99,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,99,11
+"Latencia mediana, todos los eventos (h)",111.2,17.0,-94.2,100,17
+"Latencia P90, todos los eventos (h)",183.4,29.9,-153.5,100,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,100,17
+Detección a tiempo (%),52.9,100.0,47.1,100,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,100,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,100,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,100,17
+"Latencia mediana, todos los eventos (h)",110.0,17.0,-93.0,101,12
+"Latencia P90, todos los eventos (h)",185.3,31.6,-153.7,101,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,101,12
+Detección a tiempo (%),58.3,100.0,41.7,101,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,101,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,101,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,101,12
+"Latencia mediana, todos los eventos (h)",107.1,17.7,-89.4,102,10
+"Latencia P90, todos los eventos (h)",183.9,31.6,-152.3,102,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,102,10
+Detección a tiempo (%),60.0,100.0,40.0,102,10
+"Margen de reacción mediano (h), todos los afectados",237.0,323.0,86.0,102,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,102,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,102,10
+"Latencia mediana, todos los eventos (h)",112.7,17.2,-95.5,103,16
+"Latencia P90, todos los eventos (h)",186.4,30.4,-156.1,103,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,103,16
+Detección a tiempo (%),68.8,100.0,31.2,103,16
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,103,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,103,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,103,16
+"Latencia mediana, todos los eventos (h)",108.0,17.4,-90.6,104,15
+"Latencia P90, todos los eventos (h)",181.3,31.9,-149.4,104,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,104,15
+Detección a tiempo (%),73.3,100.0,26.7,104,15
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,104,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,104,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,104,15
+"Latencia mediana, todos los eventos (h)",111.6,17.7,-94.0,105,12
+"Latencia P90, todos los eventos (h)",186.0,32.2,-153.7,105,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,105,12
+Detección a tiempo (%),50.0,100.0,50.0,105,12
+"Margen de reacción mediano (h), todos los afectados",69.0,251.0,182.0,105,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,105,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,105,12
+"Latencia mediana, todos los eventos (h)",110.7,17.0,-93.7,106,18
+"Latencia P90, todos los eventos (h)",183.9,33.2,-150.7,106,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,106,18
+Detección a tiempo (%),66.7,100.0,33.3,106,18
+"Margen de reacción mediano (h), todos los afectados",153.0,239.0,86.0,106,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,106,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,106,18
+"Latencia mediana, todos los eventos (h)",108.8,17.3,-91.5,107,10
+"Latencia P90, todos los eventos (h)",184.7,30.4,-154.3,107,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,107,10
+Detección a tiempo (%),70.0,100.0,30.0,107,10
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,107,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,107,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,107,10
+"Latencia mediana, todos los eventos (h)",107.9,17.1,-90.8,108,19
+"Latencia P90, todos los eventos (h)",184.5,31.2,-153.3,108,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,108,19
+Detección a tiempo (%),68.4,100.0,31.6,108,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,108,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,108,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,108,19
+"Latencia mediana, todos los eventos (h)",110.7,17.0,-93.7,109,19
+"Latencia P90, todos los eventos (h)",185.6,31.0,-154.6,109,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,109,19
+Detección a tiempo (%),57.9,100.0,42.1,109,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,109,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,109,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,109,19
+"Latencia mediana, todos los eventos (h)",108.9,17.6,-91.3,110,12
+"Latencia P90, todos los eventos (h)",184.3,30.4,-153.9,110,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,110,12
+Detección a tiempo (%),50.0,100.0,50.0,110,12
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,110,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,110,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,110,12
+"Latencia mediana, todos los eventos (h)",107.8,17.2,-90.6,111,10
+"Latencia P90, todos los eventos (h)",186.3,31.2,-155.1,111,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,111,10
+Detección a tiempo (%),70.0,100.0,30.0,111,10
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,111,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,111,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,111,10
+"Latencia mediana, todos los eventos (h)",110.1,17.2,-92.9,112,11
+"Latencia P90, todos los eventos (h)",182.8,30.7,-152.1,112,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,112,11
+Detección a tiempo (%),72.7,100.0,27.3,112,11
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,112,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,112,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,112,11
+"Latencia mediana, todos los eventos (h)",113.1,17.6,-95.5,113,22
+"Latencia P90, todos los eventos (h)",184.4,30.9,-153.6,113,22
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,113,22
+Detección a tiempo (%),63.6,100.0,36.4,113,22
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,113,22
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,113,22
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,113,22
+"Latencia mediana, todos los eventos (h)",114.5,17.5,-97.0,114,19
+"Latencia P90, todos los eventos (h)",187.5,30.8,-156.7,114,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,114,19
+Detección a tiempo (%),68.4,100.0,31.6,114,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,114,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,114,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,114,19
+"Latencia mediana, todos los eventos (h)",107.8,17.4,-90.5,115,16
+"Latencia P90, todos los eventos (h)",183.8,30.9,-152.8,115,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,115,16
+Detección a tiempo (%),43.8,100.0,56.2,115,16
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,115,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,115,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,115,16
+"Latencia mediana, todos los eventos (h)",110.5,17.0,-93.5,116,14
+"Latencia P90, todos los eventos (h)",184.4,30.8,-153.6,116,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,116,14
+Detección a tiempo (%),78.6,100.0,21.4,116,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,116,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,116,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,116,14
+"Latencia mediana, todos los eventos (h)",112.0,16.7,-95.3,117,11
+"Latencia P90, todos los eventos (h)",188.3,31.4,-156.9,117,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,117,11
+Detección a tiempo (%),54.5,100.0,45.5,117,11
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,117,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,117,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,117,11
+"Latencia mediana, todos los eventos (h)",110.9,17.3,-93.7,118,10
+"Latencia P90, todos los eventos (h)",183.4,31.8,-151.5,118,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,118,10
+Detección a tiempo (%),70.0,100.0,30.0,118,10
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,118,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,118,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,118,10
+"Latencia mediana, todos los eventos (h)",113.6,17.1,-96.5,119,15
+"Latencia P90, todos los eventos (h)",187.3,30.3,-156.9,119,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,119,15
+Detección a tiempo (%),60.0,100.0,40.0,119,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,119,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,119,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,119,15
+"Latencia mediana, todos los eventos (h)",111.2,17.1,-94.0,120,16
+"Latencia P90, todos los eventos (h)",186.8,32.4,-154.4,120,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,120,16
+Detección a tiempo (%),56.2,100.0,43.8,120,16
+"Margen de reacción mediano (h), todos los afectados",153.0,239.0,86.0,120,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,120,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,120,16
+"Latencia mediana, todos los eventos (h)",110.3,17.7,-92.6,121,10
+"Latencia P90, todos los eventos (h)",186.9,31.1,-155.8,121,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,121,10
+Detección a tiempo (%),80.0,100.0,20.0,121,10
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,121,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,121,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,121,10
+"Latencia mediana, todos los eventos (h)",110.2,17.3,-92.9,122,17
+"Latencia P90, todos los eventos (h)",183.0,32.2,-150.8,122,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,122,17
+Detección a tiempo (%),70.6,100.0,29.4,122,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,122,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,122,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,122,17
+"Latencia mediana, todos los eventos (h)",112.7,17.1,-95.6,123,16
+"Latencia P90, todos los eventos (h)",184.8,30.5,-154.3,123,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,123,16
+Detección a tiempo (%),75.0,100.0,25.0,123,16
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,123,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,123,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,123,16
+"Latencia mediana, todos los eventos (h)",110.2,17.7,-92.5,124,12
+"Latencia P90, todos los eventos (h)",186.3,30.8,-155.5,124,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,124,12
+Detección a tiempo (%),58.3,100.0,41.7,124,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,124,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,124,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,124,12
+"Latencia mediana, todos los eventos (h)",106.0,17.2,-88.8,125,17
+"Latencia P90, todos los eventos (h)",183.0,31.3,-151.7,125,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,125,17
+Detección a tiempo (%),82.4,100.0,17.6,125,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,125,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,125,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,125,17
+"Latencia mediana, todos los eventos (h)",112.4,17.1,-95.3,126,15
+"Latencia P90, todos los eventos (h)",187.3,31.3,-156.0,126,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,126,15
+Detección a tiempo (%),60.0,100.0,40.0,126,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,126,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,126,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,126,15
+"Latencia mediana, todos los eventos (h)",108.2,17.5,-90.7,127,7
+"Latencia P90, todos los eventos (h)",186.7,32.3,-154.4,127,7
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,127,7
+Detección a tiempo (%),57.1,100.0,42.9,127,7
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,127,7
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,127,7
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,127,7
+"Latencia mediana, todos los eventos (h)",110.5,17.5,-93.0,128,18
+"Latencia P90, todos los eventos (h)",185.3,31.8,-153.5,128,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,128,18
+Detección a tiempo (%),61.1,100.0,38.9,128,18
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,128,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,128,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,128,18
+"Latencia mediana, todos los eventos (h)",113.0,16.8,-96.2,129,10
+"Latencia P90, todos los eventos (h)",185.8,31.3,-154.5,129,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,129,10
+Detección a tiempo (%),80.0,100.0,20.0,129,10
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,129,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,129,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,129,10
+"Latencia mediana, todos los eventos (h)",111.0,17.0,-94.1,130,17
+"Latencia P90, todos los eventos (h)",189.0,31.4,-157.7,130,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,130,17
+Detección a tiempo (%),64.7,100.0,35.3,130,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,130,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,130,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,130,17
+"Latencia mediana, todos los eventos (h)",111.2,17.6,-93.6,131,15
+"Latencia P90, todos los eventos (h)",184.7,31.0,-153.7,131,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,131,15
+Detección a tiempo (%),46.7,100.0,53.3,131,15
+"Margen de reacción mediano (h), todos los afectados",-15.0,227.0,242.0,131,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,131,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,131,15
+"Latencia mediana, todos los eventos (h)",113.1,17.3,-95.8,132,13
+"Latencia P90, todos los eventos (h)",185.5,30.4,-155.1,132,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,132,13
+Detección a tiempo (%),76.9,100.0,23.1,132,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,132,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,132,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,132,13
+"Latencia mediana, todos los eventos (h)",107.3,17.2,-90.1,133,15
+"Latencia P90, todos los eventos (h)",181.6,30.6,-151.0,133,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,133,15
+Detección a tiempo (%),60.0,100.0,40.0,133,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,133,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,133,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,133,15
+"Latencia mediana, todos los eventos (h)",108.6,17.5,-91.1,134,19
+"Latencia P90, todos los eventos (h)",182.6,34.0,-148.7,134,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,134,19
+Detección a tiempo (%),68.4,100.0,31.6,134,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,134,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,134,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,134,19
+"Latencia mediana, todos los eventos (h)",109.3,17.5,-91.9,135,19
+"Latencia P90, todos los eventos (h)",184.6,31.0,-153.6,135,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,135,19
+Detección a tiempo (%),68.4,100.0,31.6,135,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,135,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,135,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,135,19
+"Latencia mediana, todos los eventos (h)",113.0,17.4,-95.7,136,12
+"Latencia P90, todos los eventos (h)",184.6,30.5,-154.1,136,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,136,12
+Detección a tiempo (%),75.0,100.0,25.0,136,12
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,136,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,136,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,136,12
+"Latencia mediana, todos los eventos (h)",108.8,17.1,-91.7,137,14
+"Latencia P90, todos los eventos (h)",184.3,30.2,-154.0,137,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,137,14
+Detección a tiempo (%),7.1,100.0,92.9,137,14
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,137,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,137,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,137,14
+"Latencia mediana, todos los eventos (h)",109.0,17.7,-91.3,138,9
+"Latencia P90, todos los eventos (h)",184.4,29.4,-155.1,138,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,138,9
+Detección a tiempo (%),66.7,100.0,33.3,138,9
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,138,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,138,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,138,9
+"Latencia mediana, todos los eventos (h)",111.3,17.1,-94.2,139,15
+"Latencia P90, todos los eventos (h)",188.3,32.7,-155.5,139,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,139,15
+Detección a tiempo (%),80.0,100.0,20.0,139,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,139,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,139,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,139,15
+"Latencia mediana, todos los eventos (h)",111.9,17.3,-94.7,140,12
+"Latencia P90, todos los eventos (h)",186.8,31.4,-155.4,140,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,140,12
+Detección a tiempo (%),50.0,100.0,50.0,140,12
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,140,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,140,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,140,12
+"Latencia mediana, todos los eventos (h)",108.4,17.4,-91.0,141,16
+"Latencia P90, todos los eventos (h)",182.9,30.9,-152.0,141,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,141,16
+Detección a tiempo (%),56.2,100.0,43.8,141,16
+"Margen de reacción mediano (h), todos los afectados",153.0,215.0,62.0,141,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,141,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,141,16
+"Latencia mediana, todos los eventos (h)",106.7,17.1,-89.6,142,16
+"Latencia P90, todos los eventos (h)",185.6,30.8,-154.8,142,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,142,16
+Detección a tiempo (%),50.0,100.0,50.0,142,16
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,142,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,142,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,142,16
+"Latencia mediana, todos los eventos (h)",114.0,17.8,-96.2,143,15
+"Latencia P90, todos los eventos (h)",185.3,33.6,-151.8,143,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,143,15
+Detección a tiempo (%),53.3,100.0,46.7,143,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,143,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,143,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,143,15
+"Latencia mediana, todos los eventos (h)",113.0,17.2,-95.8,144,15
+"Latencia P90, todos los eventos (h)",187.2,29.2,-158.0,144,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,144,15
+Detección a tiempo (%),73.3,100.0,26.7,144,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,144,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,144,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,144,15
+"Latencia mediana, todos los eventos (h)",107.8,17.1,-90.6,145,21
+"Latencia P90, todos los eventos (h)",182.0,30.4,-151.5,145,21
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,145,21
+Detección a tiempo (%),66.7,100.0,33.3,145,21
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,145,21
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,145,21
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,145,21
+"Latencia mediana, todos los eventos (h)",110.1,17.1,-93.0,146,18
+"Latencia P90, todos los eventos (h)",185.9,29.2,-156.7,146,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,146,18
+Detección a tiempo (%),61.1,100.0,38.9,146,18
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,146,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,146,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,146,18
+"Latencia mediana, todos los eventos (h)",109.6,17.0,-92.6,147,12
+"Latencia P90, todos los eventos (h)",184.9,32.5,-152.4,147,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,147,12
+Detección a tiempo (%),50.0,100.0,50.0,147,12
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,147,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,147,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,147,12
+"Latencia mediana, todos los eventos (h)",109.3,17.3,-92.0,148,23
+"Latencia P90, todos los eventos (h)",183.9,31.4,-152.5,148,23
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,148,23
+Detección a tiempo (%),82.6,100.0,17.4,148,23
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,148,23
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,148,23
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,148,23
+"Latencia mediana, todos los eventos (h)",111.8,17.7,-94.1,149,5
+"Latencia P90, todos los eventos (h)",186.9,32.6,-154.3,149,5
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,149,5
+Detección a tiempo (%),80.0,100.0,20.0,149,5
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,149,5
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,149,5
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,149,5
+"Latencia mediana, todos los eventos (h)",115.7,17.3,-98.4,150,6
+"Latencia P90, todos los eventos (h)",184.0,31.2,-152.8,150,6
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,150,6
+Detección a tiempo (%),83.3,100.0,16.7,150,6
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,150,6
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,150,6
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,150,6
+"Latencia mediana, todos los eventos (h)",110.4,17.8,-92.6,151,15
+"Latencia P90, todos los eventos (h)",184.9,32.4,-152.6,151,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,151,15
+Detección a tiempo (%),73.3,100.0,26.7,151,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,151,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,151,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,151,15
+"Latencia mediana, todos los eventos (h)",107.8,17.5,-90.3,152,15
+"Latencia P90, todos los eventos (h)",182.0,29.7,-152.3,152,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,152,15
+Detección a tiempo (%),60.0,100.0,40.0,152,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,152,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,152,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,152,15
+"Latencia mediana, todos los eventos (h)",111.3,17.2,-94.1,153,9
+"Latencia P90, todos los eventos (h)",187.4,31.1,-156.3,153,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,153,9
+Detección a tiempo (%),55.6,100.0,44.4,153,9
+"Margen de reacción mediano (h), todos los afectados",153.0,227.0,74.0,153,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,153,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,153,9
+"Latencia mediana, todos los eventos (h)",110.2,17.6,-92.6,154,13
+"Latencia P90, todos los eventos (h)",184.4,32.3,-152.1,154,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,154,13
+Detección a tiempo (%),69.2,100.0,30.8,154,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,154,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,154,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,154,13
+"Latencia mediana, todos los eventos (h)",110.5,17.2,-93.2,155,9
+"Latencia P90, todos los eventos (h)",184.8,31.2,-153.6,155,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,155,9
+Detección a tiempo (%),55.6,100.0,44.4,155,9
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,155,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,155,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,155,9
+"Latencia mediana, todos los eventos (h)",115.1,17.3,-97.9,156,19
+"Latencia P90, todos los eventos (h)",186.9,31.4,-155.4,156,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,156,19
+Detección a tiempo (%),63.2,100.0,36.8,156,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,156,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,156,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,156,19
+"Latencia mediana, todos los eventos (h)",113.5,17.1,-96.5,157,12
+"Latencia P90, todos los eventos (h)",186.3,30.2,-156.1,157,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,157,12
+Detección a tiempo (%),66.7,100.0,33.3,157,12
+"Margen de reacción mediano (h), todos los afectados",153.0,335.0,182.0,157,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,157,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,157,12
+"Latencia mediana, todos los eventos (h)",110.0,17.0,-92.9,158,12
+"Latencia P90, todos los eventos (h)",185.1,30.5,-154.6,158,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,158,12
+Detección a tiempo (%),50.0,100.0,50.0,158,12
+"Margen de reacción mediano (h), todos los afectados",69.0,167.0,98.0,158,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,158,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,158,12
+"Latencia mediana, todos los eventos (h)",109.7,17.0,-92.7,159,13
+"Latencia P90, todos los eventos (h)",183.9,31.5,-152.4,159,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,159,13
+Detección a tiempo (%),38.5,100.0,61.5,159,13
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,159,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,159,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,159,13
+"Latencia mediana, todos los eventos (h)",110.7,17.8,-93.0,160,15
+"Latencia P90, todos los eventos (h)",184.6,32.2,-152.4,160,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,160,15
+Detección a tiempo (%),66.7,100.0,33.3,160,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,160,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,160,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,160,15
+"Latencia mediana, todos los eventos (h)",110.1,17.4,-92.6,161,9
+"Latencia P90, todos los eventos (h)",186.4,31.5,-154.9,161,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,161,9
+Detección a tiempo (%),33.3,100.0,66.7,161,9
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,161,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,161,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,161,9
+"Latencia mediana, todos los eventos (h)",108.3,17.4,-90.9,162,16
+"Latencia P90, todos los eventos (h)",185.0,31.9,-153.1,162,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,162,16
+Detección a tiempo (%),56.2,100.0,43.8,162,16
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,162,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,162,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,162,16
+"Latencia mediana, todos los eventos (h)",111.1,17.5,-93.6,163,15
+"Latencia P90, todos los eventos (h)",185.7,30.4,-155.3,163,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,163,15
+Detección a tiempo (%),60.0,100.0,40.0,163,15
+"Margen de reacción mediano (h), todos los afectados",153.0,203.0,50.0,163,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,163,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,163,15
+"Latencia mediana, todos los eventos (h)",106.4,17.6,-88.8,164,15
+"Latencia P90, todos los eventos (h)",182.9,32.6,-150.3,164,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,164,15
+Detección a tiempo (%),86.7,100.0,13.3,164,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,164,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,164,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,164,15
+"Latencia mediana, todos los eventos (h)",112.1,16.9,-95.2,165,9
+"Latencia P90, todos los eventos (h)",185.9,32.0,-154.0,165,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,165,9
+Detección a tiempo (%),55.6,100.0,44.4,165,9
+"Margen de reacción mediano (h), todos los afectados",153.0,227.0,74.0,165,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,165,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,165,9
+"Latencia mediana, todos los eventos (h)",114.2,17.2,-97.0,166,15
+"Latencia P90, todos los eventos (h)",183.5,30.7,-152.8,166,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,166,15
+Detección a tiempo (%),60.0,100.0,40.0,166,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,166,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,166,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,166,15
+"Latencia mediana, todos los eventos (h)",110.7,17.3,-93.4,167,13
+"Latencia P90, todos los eventos (h)",185.0,32.0,-153.0,167,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,167,13
+Detección a tiempo (%),76.9,100.0,23.1,167,13
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,167,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,167,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,167,13
+"Latencia mediana, todos los eventos (h)",112.6,17.2,-95.4,168,14
+"Latencia P90, todos los eventos (h)",187.5,29.9,-157.6,168,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,168,14
+Detección a tiempo (%),64.3,100.0,35.7,168,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,168,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,168,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,168,14
+"Latencia mediana, todos los eventos (h)",113.5,17.3,-96.2,169,15
+"Latencia P90, todos los eventos (h)",186.7,30.9,-155.9,169,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,169,15
+Detección a tiempo (%),60.0,100.0,40.0,169,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,169,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,169,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,169,15
+"Latencia mediana, todos los eventos (h)",106.3,17.4,-88.9,170,18
+"Latencia P90, todos los eventos (h)",184.1,29.7,-154.4,170,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,170,18
+Detección a tiempo (%),77.8,100.0,22.2,170,18
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,170,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,170,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,170,18
+"Latencia mediana, todos los eventos (h)",109.6,17.4,-92.2,171,12
+"Latencia P90, todos los eventos (h)",184.6,31.0,-153.7,171,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,171,12
+Detección a tiempo (%),58.3,100.0,41.7,171,12
+"Margen de reacción mediano (h), todos los afectados",153.0,239.0,86.0,171,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,171,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,171,12
+"Latencia mediana, todos los eventos (h)",108.7,17.3,-91.4,172,15
+"Latencia P90, todos los eventos (h)",186.0,32.1,-153.9,172,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,172,15
+Detección a tiempo (%),60.0,100.0,40.0,172,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,172,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,172,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,172,15
+"Latencia mediana, todos los eventos (h)",113.0,17.0,-96.0,173,11
+"Latencia P90, todos los eventos (h)",182.4,29.7,-152.8,173,11
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,173,11
+Detección a tiempo (%),90.9,100.0,9.1,173,11
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,173,11
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,173,11
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,173,11
+"Latencia mediana, todos los eventos (h)",111.0,17.1,-93.9,174,10
+"Latencia P90, todos los eventos (h)",186.9,31.9,-155.0,174,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,174,10
+Detección a tiempo (%),60.0,100.0,40.0,174,10
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,174,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,174,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,174,10
+"Latencia mediana, todos los eventos (h)",108.3,17.6,-90.7,175,8
+"Latencia P90, todos los eventos (h)",185.6,31.1,-154.6,175,8
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,175,8
+Detección a tiempo (%),75.0,100.0,25.0,175,8
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,175,8
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,175,8
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,175,8
+"Latencia mediana, todos los eventos (h)",112.9,17.6,-95.4,176,13
+"Latencia P90, todos los eventos (h)",189.3,32.3,-157.1,176,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,176,13
+Detección a tiempo (%),61.5,100.0,38.5,176,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,176,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,176,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,176,13
+"Latencia mediana, todos los eventos (h)",107.3,17.3,-90.0,177,8
+"Latencia P90, todos los eventos (h)",184.2,31.2,-152.9,177,8
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,177,8
+Detección a tiempo (%),25.0,100.0,75.0,177,8
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,177,8
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,177,8
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,177,8
+"Latencia mediana, todos los eventos (h)",110.5,17.6,-92.9,178,27
+"Latencia P90, todos los eventos (h)",184.9,30.8,-154.0,178,27
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,178,27
+Detección a tiempo (%),70.4,100.0,29.6,178,27
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,178,27
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,178,27
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,178,27
+"Latencia mediana, todos los eventos (h)",110.5,17.1,-93.4,179,15
+"Latencia P90, todos los eventos (h)",185.2,32.4,-152.8,179,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,179,15
+Detección a tiempo (%),53.3,100.0,46.7,179,15
+"Margen de reacción mediano (h), todos los afectados",153.0,203.0,50.0,179,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,179,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,179,15
+"Latencia mediana, todos los eventos (h)",113.2,17.3,-95.9,180,17
+"Latencia P90, todos los eventos (h)",184.2,31.3,-152.9,180,17
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,180,17
+Detección a tiempo (%),70.6,100.0,29.4,180,17
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,180,17
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,180,17
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,180,17
+"Latencia mediana, todos los eventos (h)",109.8,17.3,-92.5,181,14
+"Latencia P90, todos los eventos (h)",183.7,32.1,-151.6,181,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,181,14
+Detección a tiempo (%),57.1,100.0,42.9,181,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,181,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,181,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,181,14
+"Latencia mediana, todos los eventos (h)",106.9,17.6,-89.3,182,22
+"Latencia P90, todos los eventos (h)",184.5,31.8,-152.7,182,22
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,182,22
+Detección a tiempo (%),40.9,100.0,59.1,182,22
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,182,22
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,182,22
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,182,22
+"Latencia mediana, todos los eventos (h)",104.4,17.3,-87.2,183,13
+"Latencia P90, todos los eventos (h)",181.0,31.1,-149.9,183,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,183,13
+Detección a tiempo (%),46.2,100.0,53.8,183,13
+"Margen de reacción mediano (h), todos los afectados",-15.0,83.0,98.0,183,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,183,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,183,13
+"Latencia mediana, todos los eventos (h)",111.2,17.4,-93.8,184,15
+"Latencia P90, todos los eventos (h)",186.9,30.3,-156.5,184,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,184,15
+Detección a tiempo (%),73.3,100.0,26.7,184,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,184,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,184,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,184,15
+"Latencia mediana, todos los eventos (h)",113.8,17.6,-96.2,185,15
+"Latencia P90, todos los eventos (h)",184.1,31.2,-152.9,185,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,185,15
+Detección a tiempo (%),53.3,100.0,46.7,185,15
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,185,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,185,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,185,15
+"Latencia mediana, todos los eventos (h)",110.4,16.9,-93.5,186,9
+"Latencia P90, todos los eventos (h)",186.3,30.3,-156.0,186,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,186,9
+Detección a tiempo (%),55.6,100.0,44.4,186,9
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,186,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,186,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,186,9
+"Latencia mediana, todos los eventos (h)",107.8,17.3,-90.5,187,13
+"Latencia P90, todos los eventos (h)",181.0,31.4,-149.5,187,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,187,13
+Detección a tiempo (%),61.5,100.0,38.5,187,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,187,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,187,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,187,13
+"Latencia mediana, todos los eventos (h)",112.5,16.9,-95.6,188,10
+"Latencia P90, todos los eventos (h)",185.6,30.8,-154.8,188,10
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,188,10
+Detección a tiempo (%),90.0,100.0,10.0,188,10
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,188,10
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,188,10
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,188,10
+"Latencia mediana, todos los eventos (h)",111.2,17.1,-94.1,189,9
+"Latencia P90, todos los eventos (h)",184.3,31.0,-153.3,189,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,189,9
+Detección a tiempo (%),77.8,100.0,22.2,189,9
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,189,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,189,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,189,9
+"Latencia mediana, todos los eventos (h)",104.8,17.1,-87.7,190,14
+"Latencia P90, todos los eventos (h)",184.3,34.1,-150.3,190,14
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,190,14
+Detección a tiempo (%),64.3,100.0,35.7,190,14
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,190,14
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,190,14
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,190,14
+"Latencia mediana, todos los eventos (h)",109.3,17.6,-91.7,191,13
+"Latencia P90, todos los eventos (h)",180.9,31.1,-149.9,191,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,191,13
+Detección a tiempo (%),53.8,100.0,46.2,191,13
+"Margen de reacción mediano (h), todos los afectados",153.0,227.0,74.0,191,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,191,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,191,13
+"Latencia mediana, todos los eventos (h)",109.1,17.1,-92.0,192,12
+"Latencia P90, todos los eventos (h)",184.6,29.9,-154.8,192,12
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,192,12
+Detección a tiempo (%),100.0,100.0,0.0,192,12
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,192,12
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,192,12
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,192,12
+"Latencia mediana, todos los eventos (h)",113.9,17.3,-96.6,193,13
+"Latencia P90, todos los eventos (h)",184.9,29.9,-155.1,193,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,193,13
+Detección a tiempo (%),69.2,100.0,30.8,193,13
+"Margen de reacción mediano (h), todos los afectados",321.0,419.0,98.0,193,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,193,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,193,13
+"Latencia mediana, todos los eventos (h)",109.8,17.0,-92.8,194,9
+"Latencia P90, todos los eventos (h)",185.2,31.6,-153.6,194,9
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,194,9
+Detección a tiempo (%),88.9,100.0,11.1,194,9
+"Margen de reacción mediano (h), todos los afectados",321.0,371.0,50.0,194,9
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,194,9
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,194,9
+"Latencia mediana, todos los eventos (h)",114.6,17.0,-97.7,195,18
+"Latencia P90, todos los eventos (h)",184.6,31.6,-153.0,195,18
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,195,18
+Detección a tiempo (%),72.2,100.0,27.8,195,18
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,195,18
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,195,18
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,195,18
+"Latencia mediana, todos los eventos (h)",107.7,17.1,-90.6,196,13
+"Latencia P90, todos los eventos (h)",185.3,29.7,-155.6,196,13
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,196,13
+Detección a tiempo (%),76.9,100.0,23.1,196,13
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,196,13
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,196,13
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,196,13
+"Latencia mediana, todos los eventos (h)",107.0,17.2,-89.8,197,15
+"Latencia P90, todos los eventos (h)",183.8,33.0,-150.8,197,15
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,197,15
+Detección a tiempo (%),73.3,100.0,26.7,197,15
+"Margen de reacción mediano (h), todos los afectados",321.0,395.0,74.0,197,15
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,197,15
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,197,15
+"Latencia mediana, todos los eventos (h)",112.5,17.6,-94.9,198,20
+"Latencia P90, todos los eventos (h)",187.1,31.6,-155.5,198,20
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,198,20
+Detección a tiempo (%),80.0,100.0,20.0,198,20
+"Margen de reacción mediano (h), todos los afectados",237.0,335.0,98.0,198,20
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,198,20
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,198,20
+"Latencia mediana, todos los eventos (h)",112.1,17.9,-94.2,199,19
+"Latencia P90, todos los eventos (h)",185.7,30.6,-155.1,199,19
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,199,19
+Detección a tiempo (%),68.4,100.0,31.6,199,19
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,199,19
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,199,19
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,199,19
+"Latencia mediana, todos los eventos (h)",108.8,17.2,-91.6,200,16
+"Latencia P90, todos los eventos (h)",185.4,31.9,-153.6,200,16
+"Latencia mediana, eventos de la disrupción (h)",119.0,21.0,-98.0,200,16
+Detección a tiempo (%),62.5,100.0,37.5,200,16
+"Margen de reacción mediano (h), todos los afectados",153.0,251.0,98.0,200,16
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,5.0,-7.0,200,16
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,5.0,-17.0,200,16

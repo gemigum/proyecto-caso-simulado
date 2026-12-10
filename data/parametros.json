@@ -1,0 +1,144 @@
+{
+  "semilla": 42,
+  "fecha_inicio": "2026-05-04",
+  "semanas": 26,
+  "contenedores_mes": 100,
+  "contenedores_por_embarque": {
+    "1": 0.55,
+    "2": 0.3,
+    "3": 0.15
+  },
+  "toneladas_por_contenedor": [
+    22.0,
+    26.0
+  ],
+  "destinos": {
+    "China": 0.495,
+    "Europa": 0.217,
+    "EE. UU.": 0.194,
+    "Otros": 0.094
+  },
+  "estacionalidad": {
+    "1": 0.92,
+    "2": 0.88,
+    "3": 0.97,
+    "4": 1.0,
+    "5": 1.02,
+    "6": 0.98,
+    "7": 1.05,
+    "8": 1.06,
+    "9": 1.03,
+    "10": 1.05,
+    "11": 1.03,
+    "12": 1.01
+  },
+  "navieras": {
+    "Naviera A": {
+      "cuota": 0.3,
+      "dia_zarpe": 1
+    },
+    "Naviera B": {
+      "cuota": 0.25,
+      "dia_zarpe": 3
+    },
+    "Naviera C": {
+      "cuota": 0.2,
+      "dia_zarpe": 4
+    },
+    "Naviera D": {
+      "cuota": 0.15,
+      "dia_zarpe": 2
+    },
+    "Naviera E": {
+      "cuota": 0.1,
+      "dia_zarpe": 5
+    }
+  },
+  "hora_zarpe": 18,
+  "cutoff_carga_h": 48,
+  "cutoff_documental_h": 72,
+  "limite_certificado_h": 24,
+  "plan_creado_dias_antes": [
+    12,
+    25
+  ],
+  "reserva_confirmacion_mediana_h": 36,
+  "contenedor_asignado_dias_antes": [
+    4,
+    8
+  ],
+  "llenado_h_antes": [
+    60,
+    96
+  ],
+  "dias_en_camara": [
+    2,
+    8
+  ],
+  "dae_h_antes": [
+    72,
+    144
+  ],
+  "certificado_h_antes_normal": [
+    50,
+    120
+  ],
+  "certificado_h_antes_tardio": [
+    26,
+    48
+  ],
+  "prob_certificado_tardio": 0.12,
+  "camaras": {
+    "Cámara 1": 350,
+    "Cámara 2": 300,
+    "Cámara 3": 250
+  },
+  "umbral_ocupacion_pct": 85,
+  "lb_registro_mediana_h": 20,
+  "lb_registro_sigma": 0.9,
+  "lb_consolidacion_dias": [
+    0
+  ],
+  "lb_consolidacion_hora": 9,
+  "n1_registro_mediana_h": 3,
+  "n1_registro_sigma": 0.8,
+  "n1_prob_registro_tardio": 0.08,
+  "n1_registro_tardio_h": [
+    24,
+    60
+  ],
+  "n1_refresco_horas": [
+    7
+  ],
+  "n1_prob_omision_campo": 0.03,
+  "disrupcion_semana": 18,
+  "disrupcion_dia": 2,
+  "disrupcion_hora": 10,
+  "disrupcion_naviera": "Naviera A",
+  "disrupcion_ventana_dias": 21,
+  "disrupcion_retraso_dias": 5,
+  "disrupcion_prop_no_confirmada": 0.3,
+  "disrupcion_reprogramacion_dias": 7,
+  "esfuerzo": {
+    "Q1. Contenedores por confirmar (próximos 7 días)": {
+      "lb_fuentes": 2,
+      "lb_pasos": 4
+    },
+    "Q2. Certificado pendiente a < 48 h del zarpe": {
+      "lb_fuentes": 3,
+      "lb_pasos": 5
+    },
+    "Q3. Ocupación de cámaras en la semana": {
+      "lb_fuentes": 2,
+      "lb_pasos": 4
+    },
+    "Q4. Toneladas por destino y semana": {
+      "lb_fuentes": 2,
+      "lb_pasos": 3
+    },
+    "Q5. Embarques afectados por cambio de zarpe": {
+      "lb_fuentes": 3,
+      "lb_pasos": 6
+    }
+  }
+}

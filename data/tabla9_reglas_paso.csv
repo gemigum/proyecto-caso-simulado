@@ -1,0 +1,22 @@
+﻿semana,fecha_corte,cobertura_pct,completitud_pct,oportunidad_pct,cumple_cobertura,cumple_completitud,cumple_oportunidad,cumple_datos
+4,2026-05-25 08:00:00,100.0,94.4,90.0,True,True,True,True
+5,2026-06-01 08:00:00,95.8,96.2,90.8,True,True,True,True
+6,2026-06-08 08:00:00,100.0,92.4,96.1,True,True,True,True
+7,2026-06-15 08:00:00,100.0,98.1,94.3,True,True,True,True
+8,2026-06-22 08:00:00,100.0,96.8,95.5,True,True,True,True
+9,2026-06-29 08:00:00,100.0,94.4,94.7,True,True,True,True
+10,2026-07-06 08:00:00,100.0,93.3,94.4,True,True,True,True
+11,2026-07-13 08:00:00,100.0,92.2,87.4,True,True,False,False
+12,2026-07-20 08:00:00,100.0,93.7,88.5,True,True,False,False
+13,2026-07-27 08:00:00,100.0,96.9,92.6,True,True,True,True
+14,2026-08-03 08:00:00,100.0,93.9,92.6,True,True,True,True
+15,2026-08-10 08:00:00,100.0,91.7,89.0,True,True,False,False
+16,2026-08-17 08:00:00,100.0,95.1,91.7,True,True,True,True
+17,2026-08-24 08:00:00,97.4,98.0,96.2,True,True,True,True
+18,2026-08-31 08:00:00,100.0,98.5,93.8,True,True,True,True
+19,2026-09-07 08:00:00,100.0,97.6,90.6,True,True,True,True
+20,2026-09-14 08:00:00,100.0,93.6,92.7,True,True,True,True
+21,2026-09-21 08:00:00,100.0,100.0,95.5,True,True,True,True
+22,2026-09-28 08:00:00,100.0,93.5,92.2,True,True,True,True
+23,2026-10-05 08:00:00,100.0,96.9,93.6,True,True,True,True
+24,2026-10-12 08:00:00,100.0,94.4,89.2,True,True,False,False

@@ -1,0 +1,19 @@
+﻿embarque_id,naviera,destino,tipo_afectacion,cutoff_carga,limite_accion,visible_lb,a_tiempo_lb,margen_lb_h,visible_n1,a_tiempo_n1,margen_n1_h
+EMB-0288,Naviera A,China,zarpe_retrasado,2026-09-13 18:00:00,2026-09-13 18:00:00,2026-09-14 09:00:00,False,-15.0,2026-09-10 07:00:00,True,83.0
+EMB-0289,Naviera A,EE. UU.,reserva_no_confirmada,2026-09-13 18:00:00,2026-09-13 18:00:00,2026-09-14 09:00:00,False,-15.0,2026-09-10 07:00:00,True,83.0
+EMB-0291,Naviera A,Europa,zarpe_retrasado,2026-09-13 18:00:00,2026-09-13 18:00:00,2026-09-14 09:00:00,False,-15.0,2026-09-10 07:00:00,True,83.0
+EMB-0294,Naviera A,China,zarpe_retrasado,2026-09-13 18:00:00,2026-09-13 18:00:00,2026-09-14 09:00:00,False,-15.0,2026-09-10 07:00:00,True,83.0
+EMB-0301,Naviera A,China,zarpe_retrasado,2026-09-20 18:00:00,2026-09-20 18:00:00,2026-09-14 09:00:00,True,153.0,2026-09-10 07:00:00,True,251.0
+EMB-0302,Naviera A,Otros,zarpe_retrasado,2026-09-20 18:00:00,2026-09-20 18:00:00,2026-09-14 09:00:00,True,153.0,2026-09-10 07:00:00,True,251.0
+EMB-0304,Naviera A,China,zarpe_retrasado,2026-09-20 18:00:00,2026-09-20 18:00:00,2026-09-14 09:00:00,True,153.0,2026-09-10 07:00:00,True,251.0
+EMB-0305,Naviera A,EE. UU.,reserva_no_confirmada,2026-09-20 18:00:00,2026-09-20 18:00:00,2026-09-14 09:00:00,True,153.0,2026-09-10 07:00:00,True,251.0
+EMB-0307,Naviera A,Europa,reserva_no_confirmada,2026-09-20 18:00:00,2026-09-20 18:00:00,2026-09-14 09:00:00,True,153.0,2026-09-10 07:00:00,True,251.0
+EMB-0312,Naviera A,China,reserva_no_confirmada,2026-09-20 18:00:00,2026-09-20 18:00:00,2026-09-14 09:00:00,True,153.0,2026-09-10 07:00:00,True,251.0
+EMB-0314,Naviera A,China,zarpe_retrasado,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-14 09:00:00,True,321.0,2026-09-10 07:00:00,True,419.0
+EMB-0316,Naviera A,China,zarpe_retrasado,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-14 09:00:00,True,321.0,2026-09-10 07:00:00,True,419.0
+EMB-0319,Naviera A,Europa,zarpe_retrasado,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-14 09:00:00,True,321.0,2026-09-10 07:00:00,True,419.0
+EMB-0321,Naviera A,EE. UU.,zarpe_retrasado,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-14 09:00:00,True,321.0,2026-09-10 07:00:00,True,419.0
+EMB-0328,Naviera A,China,zarpe_retrasado,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-14 09:00:00,True,321.0,2026-09-10 07:00:00,True,419.0
+EMB-0330,Naviera A,China,zarpe_retrasado,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-14 09:00:00,True,321.0,2026-09-10 07:00:00,True,419.0
+EMB-0331,Naviera A,Europa,reserva_no_confirmada,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-21 09:00:00,True,153.0,2026-09-10 07:00:00,True,419.0
+EMB-0336,Naviera A,China,zarpe_retrasado,2026-09-27 18:00:00,2026-09-27 18:00:00,2026-09-14 09:00:00,True,321.0,2026-09-10 07:00:00,True,419.0

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Si usas este código o estos datos, cítalos así."
+title: "Caso simulado: oportunidad de la información logística en una empacadora de camarón (generador y datos sintéticos)"
+type: software
+authors:
+  - family-names: "Guedes"
+    given-names: "Génesis"
+    affiliation: "Universidad Internacional de La Rioja (UNIR)"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+keywords:
+  - datos sintéticos
+  - logística de exportación
+  - camarón
+  - Ecuador
+  - visibilidad de la cadena de suministro
+  - simulación
+abstract: >-
+  Generador en Python y datos sintéticos del caso simulado del Trabajo Fin de Máster
+  sobre la adopción progresiva de capacidades analíticas en la logística de exportación
+  de empacadoras de camarón del Ecuador. Compara la oportunidad de la información entre
+  una consolidación manual semanal y una tabla maestra diaria ante una disrupción de
+  una naviera.

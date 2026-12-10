@@ -1,0 +1,8 @@
+﻿indicador,linea_base_media,linea_base_p2.5,linea_base_p97.5,con_N1_media,con_N1_p2.5,con_N1_p97.5
+"Latencia mediana, todos los eventos (h)",110.1,106.3,114.5,17.2,16.8,17.7
+"Latencia P90, todos los eventos (h)",184.8,181.0,188.0,31.1,29.4,33.2
+"Latencia mediana, eventos de la disrupción (h)",119.0,119.0,119.0,21.0,21.0,21.0
+Detección a tiempo (%),64.7,40.8,90.0,100.0,100.0,100.0
+"Margen de reacción mediano (h), todos los afectados",153.8,-15.0,321.0,252.4,83.0,419.0
+Esfuerzo de respuesta: fuentes (suma 5 preguntas),12.0,12.0,12.0,5.0,5.0,5.0
+Esfuerzo de respuesta: pasos manuales (suma 5 preguntas),22.0,22.0,22.0,5.0,5.0,5.0

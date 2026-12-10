@@ -1,0 +1,6 @@
+﻿pregunta,lb_fuentes,lb_pasos,n1_fuentes,n1_pasos
+Q1. Contenedores por confirmar (próximos 7 días),2,4,1,1
+Q2. Certificado pendiente a < 48 h del zarpe,3,5,1,1
+Q3. Ocupación de cámaras en la semana,2,4,1,1
+Q4. Toneladas por destino y semana,2,3,1,1
+Q5. Embarques afectados por cambio de zarpe,3,6,1,1
